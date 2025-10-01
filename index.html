@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Licanius Trilogy Quiz</title>
+  <link rel="stylesheet" href="styles/main.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <main class="container">
+    <!-- Start Screen -->
+    <section id="start-screen" class="screen active">
+      <h1>Licanius Trilogy Quiz</h1>
+      <p>Test your knowledge of James Islington's epic fantasy series.</p>
+      <button id="start-btn">Begin Your Journey</button>
+    </section>
+
+    <!-- Quiz Screen -->
+    <section id="quiz-screen" class="screen hidden">
+      <div id="progress"></div>
+      <h2 id="question-text"></h2>
+      <ul id="choices-list"></ul>
+      <button id="submit-btn" disabled>Submit Answer</button>
+      <div id="feedback"></div>
+    </section>
+
+    <!-- Results Screen -->
+    <section id="results-screen" class="screen hidden">
+      <h2>Your Trial is Complete!</h2>
+      <p id="score-text"></p>
+      <button id="restart-btn">Try Again</button>
+    </section>
+  </main>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
